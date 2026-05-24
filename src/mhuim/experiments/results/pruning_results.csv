@@ -1,0 +1,15 @@
+Algorithm,MinUtil,SearchSpaceSize,Runtime_ms,Status
+Depthfirst,100000.0,50,82,Success
+Levelwise,100000.0,848,6240,Success
+Depthfirst,90000.0,55,76,Success
+Levelwise,90000.0,1070,7925,Success
+Depthfirst,80000.0,70,98,Success
+Levelwise,80000.0,1871,14200,Success
+Depthfirst,70000.0,85,95,Success
+Levelwise,70000.0,2912,22398,Success
+Depthfirst,60000.0,107,113,Success
+Levelwise,60000.0,4744,48230,Success
+Depthfirst,50000.0,156,171,Success
+Levelwise,50000.0,10580,105424,Success
+Depthfirst,40000.0,236,175,Success
+Levelwise,40000.0,22782,197847,Success

@@ -1,0 +1,15 @@
+Algorithm,MinUtil,Runtime_ms,HUICount,Status
+Depthfirst,100000.0,206,1,Success
+Levelwise,100000.0,5334,1,Success
+Depthfirst,90000.0,132,1,Success
+Levelwise,90000.0,7438,1,Success
+Depthfirst,80000.0,95,1,Success
+Levelwise,80000.0,13825,1,Success
+Depthfirst,70000.0,93,4,Success
+Levelwise,70000.0,22552,4,Success
+Depthfirst,60000.0,110,4,Success
+Levelwise,60000.0,36499,4,Success
+Depthfirst,50000.0,165,4,Success
+Levelwise,50000.0,82764,4,Success
+Depthfirst,40000.0,187,7,Success
+Levelwise,40000.0,177658,7,Success
